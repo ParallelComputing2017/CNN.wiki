@@ -1,1 +1,2 @@
-Backlog
+* Create NeuralNetwork class
+* 
