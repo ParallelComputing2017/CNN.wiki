@@ -1,6 +1,4 @@
-* Create NeuralNetwork class
 * Average slaves models
-* Delete Previous NN
 * Posix parallelization
 * CUDA
 * Update weights
@@ -8,6 +6,10 @@
     * ReLu
     * Pool
     * Dropout
+* Sequential model test
+* Parallel model test
+* Master-slave strategy works?
 
 ## Paper
 * Compare with mojo-cnn
+* How is the data parallelization
