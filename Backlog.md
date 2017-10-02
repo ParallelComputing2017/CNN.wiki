@@ -1,3 +1,4 @@
+## Development
 * Average slaves models
 * Posix parallelization
 * CUDA
