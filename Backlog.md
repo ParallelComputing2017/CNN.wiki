@@ -1,6 +1,5 @@
 ## Development
 * Average slaves models
-* Posix parallelization
 * CUDA
 * Update weights
     * Convolutional
