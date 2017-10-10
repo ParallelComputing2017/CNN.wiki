@@ -11,7 +11,8 @@
 * Master-slave strategy works?
 
 ## Results
-* Test Error vs weights updates (iterations)
+1. Test Error vs weights updates (iterations)
+1. Test Error vs time
 
 ## Paper
 * Compare with mojo-cnn
